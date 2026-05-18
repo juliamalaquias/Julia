@@ -1,0 +1,7 @@
+Quero que a IA gere um quadro de organização de matérias para estudantes em geral (ensino médio, graduação ou pós), com o objetivo de auxiliar a organização pessoal com datas, arquivos e descrição das atividades a serem realizadas e matérias a serem revisadas.
+Considere o seguinte contexto: Você é um jovem dentro desse público e tem problemas com a organização de prazos de provas e trabalhos.
+O conteúdo deve ter formato para impressão, visualização rápida e em pdf editável.
+Evite linguagem muito técnica, metódo díficil de aderir na rotina, muita elaboração e pouca objetividade.
+
+
+
